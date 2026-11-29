@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="220">
+    <rect width="260" height="220" fill="#f9e79f"/>
+    <circle cx="130" cy="90" r="40" fill="#f5cba7"/> <!-- Голова -->
+    <path d="M 70,220 Q 130,120 190,220" fill="#c0392b"/> <!-- Волосся/Тіло -->
+</svg>

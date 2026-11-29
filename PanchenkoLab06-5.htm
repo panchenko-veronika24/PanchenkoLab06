@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна 6 — Завдання 5</title>
+    <style>
+        body { text-align: center; font-family: Arial, sans-serif; background-color: #eef2f5; }
+        h1 { color: #2c3e50; }
+        img { box-shadow: 0 4px 8px rgba(0,0,0,0.2); border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <h1>Області довільної форми</h1>
+    <p>Наведіть курсор на різні частини зображення — з'явиться відповідний текст.</p>
+
+    <!-- Створюємо карту для пейзажу (розмір 450x300) -->
+    <map name="freeMap">
+        <!-- Багатокутник (дерево) -->
+        <!-- Координати взяті з SVG-файлу landscape.svg -->
+        <area shape="poly" coords="80,200,120,120,160,200,140,200,140,240,100,240,100,200"
+              href="#" title="Дерево — символ природи та життя">
+
+        <!-- Коло (сонце) -->
+        <area shape="circle" coords="260,80,45"
+              href="#" title="Сонце — джерело світла та тепла">
+
+        <!-- Багатокутник (гора) -->
+        <area shape="poly" coords="300,200,360,100,420,200"
+              href="#" title="Гора — велич та незламність природи">
+
+        <!-- Область за замовчуванням (решта зображення - небо та земля) -->
+        <area shape="default" href="#" title="Навколишнє середовище (фон зображення)">
+    </map>
+
+    <!-- Застосовуємо карту до малюнку -->
+    <img src="image/landscape.svg" width="450" height="300"
+         usemap="#freeMap" alt="Пейзаж">
+</body>
+</html>

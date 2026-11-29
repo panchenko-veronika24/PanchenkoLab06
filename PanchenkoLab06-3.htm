@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Моя Батьківщина — Панченко</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f4f8fb; }
+        h1 { text-align: center; color: #1a5276; }
+        .gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 25px; }
+        .card { width: 320px; background: #fff; border-radius: 10px;
+                box-shadow: 0 2px 8px rgba(0,0,0,.15); overflow: hidden; }
+        .card img { width: 100%; display: block; }
+        .card p { padding: 12px; margin: 0; }
+        .card h3 { margin: 10px 12px 0; color: #1a5276; }
+    </style>
+</head>
+<body>
+    <h1>Моя Батьківщина — Україна</h1>
+    <p style="text-align:center;">Наведіть курсор на фотографії, щоб побачити підказки.</p>
+
+    <div class="gallery">
+
+        <div class="card">
+            <h3>Карпати</h3>
+            <map name="karpathy">
+                <area shape="rect" coords="0,0,320,200" href="#"
+                      title="Карпатські гори — чарівний куточок України">
+            </map>
+            <img src="image/karpaty.svg" alt="Карпати" usemap="#karpathy" width="320" height="200">
+            <p>Карпати — мальовничі гори на заході України.</p>
+        </div>
+
+        <div class="card">
+            <h3>Київ</h3>
+            <map name="kyiv">
+                <area shape="rect" coords="0,0,320,200" href="#"
+                      title="Київ — столиця України, місто з тисячолітньою історією">
+            </map>
+            <img src="image/kyiv.svg" alt="Київ" usemap="#kyiv" width="320" height="200">
+            <p>Київ — столиця, культурний та історичний центр.</p>
+        </div>
+
+        <div class="card">
+            <h3>Одеса</h3>
+            <map name="odesa">
+                <area shape="rect" coords="0,0,320,200" href="#"
+                      title="Одеса — місто біля Чорного моря">
+            </map>
+            <img src="image/odesa.svg" alt="Одеса" usemap="#odesa" width="320" height="200">
+            <p>Одеса — портове місто на березі Чорного моря.</p>
+        </div>
+
+    </div>
+</body>
+</html>

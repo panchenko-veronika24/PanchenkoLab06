@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="300">
+    <rect width="450" height="300" fill="#87CEEB"/> <!-- Небо -->
+    <circle cx="260" cy="80" r="45" fill="#FFD700"/> <!-- Сонце -->
+    <polygon points="300,200 360,100 420,200" fill="#808080"/> <!-- Гора -->
+    <polygon points="80,200 120,120 160,200 140,200 140,240 100,240 100,200" fill="#228B22"/> <!-- Дерево -->
+    <rect y="200" width="450" height="100" fill="#32CD32"/> <!-- Земля -->
+</svg>

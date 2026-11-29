@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна 6 — Завдання 4</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; background: #eef2f5; }
+        h1 { color: #2c3e50; }
+        ul { display:inline-block; text-align:left; font-size: 18px; }
+        li { margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Навігаційна карта (геометричні фігури)</h1>
+    <p>Натисніть на фігуру, щоб перейти на відповідну сторінку:</p>
+
+    <!-- Створюємо карту для фігур з файлу shapes.svg (розмір 350x320) -->
+    <map name="shapesMap">
+        <!-- Круг (синій, зліва) -->
+        <area shape="circle" coords="100,100,80"
+              href="PanchenkoLab01-9.htm" title="Моя домашня сторінка" alt="Домашня сторінка">
+        
+        <!-- Прямокутник (зелений, справа) -->
+        <area shape="rect" coords="250,50,330,150"
+              href="Panchenkoab05-3.html" title="Мої гіперпосилання" alt="Гіперпосилання">
+        
+        <!-- Багатокутник (червоний трикутник, знизу) -->
+        <area shape="poly" coords="150,200,300,300,225,300"
+              href="PanchenkoLab06-3.htm" title="Моя Батьківщина" alt="Батьківщина">
+    </map>
+
+    <img src="image/shapes.svg" width="350" height="320" border="2"
+         usemap="#shapesMap" alt="Навігаційні фігури">
+
+    <ul>
+        <li>🔵 <b>Круг</b> → Домашня сторінка (Lab01)</li>
+        <li>🟩 <b>Прямокутник</b> → Мої гіперпосилання (Lab05)</li>
+        <li>🔺 <b>Трикутник</b> → Моя Батьківщина (Lab06-3)</li>
+    </ul>
+</body>
+</html>

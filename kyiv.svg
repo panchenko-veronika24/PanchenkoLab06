@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200">
+    <rect width="320" height="200" fill="#F0F8FF"/>
+    <rect x="100" y="50" width="120" height="150" fill="#DAA520"/> <!-- Будівля -->
+    <polygon points="90,50 220,50 160,10" fill="#B22222"/> <!-- Дах -->
+    <rect x="140" y="100" width="40" height="100" fill="#8B4513"/> <!-- Двері -->
+    <circle cx="160" cy="30" r="10" fill="#FFD700"/> <!-- Купол -->
+</svg>

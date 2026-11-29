@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200">
+    <rect width="320" height="200" fill="#87CEEB"/> <!-- Небо -->
+    <polygon points="0,200 100,80 200,200" fill="#2F4F4F"/> <!-- Гора 1 -->
+    <polygon points="120,200 220,50 320,200" fill="#556B2F"/> <!-- Гора 2 -->
+    <polygon points="220,50 200,90 240,90" fill="#FFFFFF"/> <!-- Сніг на вершині -->
+    <rect y="180" width="320" height="20" fill="#228B22"/> <!-- Трава -->
+</svg>
